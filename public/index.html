@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌐 SocialConnect</h1>
+    </header>
+
+    <main class="container">
+        <!-- Create Post Section -->
+        <section class="create-post-card">
+            <h3>Share Something</h3>
+            <input type="text" id="usernameInput" placeholder="Your Name..." required>
+            <textarea id="contentInput" placeholder="What's on your mind?" rows="3" required></textarea>
+            <button id="postBtn">Post</button>
+        </section>
+
+        <!-- Feed Section -->
+        <section id="feedContainer">
+            <h2>Recent Posts</h2>
+            <!-- Posts dynamically load honge yahan -->
+            <div id="postsFeed"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
